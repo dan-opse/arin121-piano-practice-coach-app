@@ -1,0 +1,6 @@
+{
+  "name": "Piano Practice Coach",
+  "description": "Focused, timed practice planning and review coach for intermediate to advanced piano students (RCM Levels 5-10).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
